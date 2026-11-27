@@ -1,0 +1,29 @@
+.zm{
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+}
+.zm1{
+    display: flex;
+    gap: 30px;
+}
+.zm2{
+    background-color: white;
+    border: none;
+}
+.zm3 {
+    background-color: #8BAC3E;
+    padding: 20px;
+    border: none;
+    border-radius: 40px ;
+}
+@media (max-width: 500px){
+    .zm1{
+        display: none;
+    }
+    .zm2{
+        display: none;
+    }
+}
